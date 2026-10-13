@@ -1,5 +1,3 @@
-# aster
-
 A small, source-and-binary package manager written in Rust.
 
 ## Installation
