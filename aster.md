@@ -33,7 +33,7 @@ to use a different location.
 
 ## Documentation
 
-- [Creating and Managing a Repository](docs/creating-a-repository.md) - A complete guide on setting up custom package repositories, package definition JSON schemas, build systems, and repository hosting.
+- [Creating and Managing a Repository](wiki/Creating-and-Managing-an-Aster-Package-Repository) - A complete guide on setting up custom package repositories, package definition JSON schemas, build systems, and repository hosting.
 
 ## Development
 
